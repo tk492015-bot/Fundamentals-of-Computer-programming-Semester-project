@@ -992,6 +992,6 @@ This is a learning project, not a real cryptocurrency. The hash function and the
 
 Repository link is at the top. Everyone in the team committed their own work.
 
-- Muhammad Talha Saud Khan: <what you worked on>
-- Fahad Hasan: <what you worked on>
-- Muhammad Abdullah: <what you worked on>
+- Muhammad Talha Saud Khan: <Merkle root,Mining,Chain verification>
+- Fahad Hasan: <wallet,Hash,Mempool>
+- Muhammad Abdullah: <Tampering, Datapersistance, User interface, Summary >
