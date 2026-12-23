@@ -13,7 +13,7 @@ Everything is in one file (`SEMESTER_PROJ.cpp`), runs in the terminal, and uses 
 | Fahad Hasan | 609204 |
 | Muhammad Abdullah | 584882 |
 
-Git repository: <PASTE LINK HERE>
+Git repository: (https://github.com/tk492015-bot/Fundamentals-of-Computer-programming-Semester-project)
 
 ## What it does
 
